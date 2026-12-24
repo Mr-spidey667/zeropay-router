@@ -4,9 +4,14 @@
   "description": "Zero-paywall, zero-dependency OpenAI & Anthropic-compatible router that stacks free LLM tiers with live failover and quota tracking.",
   "type": "module",
   "main": "server.mjs",
+  "bin": {
+    "zeropay-router": "./cli.mjs"
+  },
   "scripts": {
     "start": "node server.mjs",
-    "dev": "node --watch server.mjs"
+    "dev": "node --watch server.mjs",
+    "setup-claude": "node cli.mjs setup-claude",
+    "setup-codex": "node cli.mjs setup-codex"
   },
   "engines": {
     "node": ">=20.0.0"

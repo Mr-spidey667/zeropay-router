@@ -32,10 +32,35 @@ npm start
 
 The server listens on `127.0.0.1:3001` by default.
 
+## Agent CLI Setup
+
+Preview configuration changes without modifying files:
+
+```bash
+node cli.mjs setup-claude --dry-run
+node cli.mjs setup-codex --dry-run
+```
+
+Configure Claude Code or Codex CLI to use ZeroPay Router:
+
+```bash
+node cli.mjs setup-claude --url http://127.0.0.1:3001 --api-key your-router-token
+node cli.mjs setup-codex --url http://127.0.0.1:3001 --api-key your-router-token
+```
+
+Existing configuration files are backed up before they are updated. For a one-off session without changing config files, launch either client with arguments after `--`:
+
+```bash
+node cli.mjs launch -- -p "explain this repo"
+node cli.mjs launch-codex -- --help
+```
+
 ## Configuration
 
 - `PORT`: server port (default `3001`)
 - `ROUTER_TOKEN`: optional shared router token
+- `ZEROPAY_URL`: router URL used by the CLI (default `http://127.0.0.1:3001`)
+- `ZEROPAY_API_KEY`: CLI router token fallback
 - Provider keys: configure the environment variables named by `catalog.json`
 
 Routes are loaded from `catalog.json` at startup. `auto:fast` prefers routes tagged `fast`; `auto:smart` prefers routes tagged `smart`.
