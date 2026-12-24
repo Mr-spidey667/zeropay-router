@@ -2,26 +2,6 @@
   "updated_at": "2026-12-24",
   "routes": [
     {
-      "id": "groq-llama-3.3-70b",
-      "provider": "groq",
-      "base_url": "https://api.groq.com/openai/v1",
-      "env_key": "GROQ_API_KEY",
-      "model": "llama-3.3-70b-versatile",
-      "tier": "smart",
-      "rpm": 30,
-      "rpd": 1000
-    },
-    {
-      "id": "gemini-2.5-flash",
-      "provider": "google",
-      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
-      "env_key": "GEMINI_API_KEY",
-      "model": "gemini-2.5-flash",
-      "tier": "fast",
-      "rpm": 15,
-      "rpd": 1500
-    },
-    {
       "id": "openrouter-free",
       "provider": "openrouter",
       "base_url": "https://openrouter.ai/api/v1",
@@ -29,7 +9,27 @@
       "model": "meta-llama/llama-3.3-70b-instruct:free",
       "tier": "smart",
       "rpm": 20,
-      "rpd": 200
+      "rpd": 200,
+      "health": {
+        "status": "healthy",
+        "latency_ms": 66,
+        "last_checked": "2026-12-24T10:45:54.496Z"
+      }
+    },
+    {
+      "id": "groq-llama-3.3-70b",
+      "provider": "groq",
+      "base_url": "https://api.groq.com/openai/v1",
+      "env_key": "GROQ_API_KEY",
+      "model": "llama-3.3-70b-versatile",
+      "tier": "smart",
+      "rpm": 30,
+      "rpd": 1000,
+      "health": {
+        "status": "reachable",
+        "latency_ms": 138,
+        "last_checked": "2026-12-24T10:45:54.523Z"
+      }
     },
     {
       "id": "mistral-small",
@@ -39,7 +39,27 @@
       "model": "mistral-small-latest",
       "tier": "fast",
       "rpm": 10,
-      "rpd": 500
+      "rpd": 500,
+      "health": {
+        "status": "reachable",
+        "latency_ms": 252,
+        "last_checked": "2026-12-24T10:45:54.683Z"
+      }
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "provider": "google",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "env_key": "GEMINI_API_KEY",
+      "model": "gemini-2.5-flash",
+      "tier": "fast",
+      "rpm": 15,
+      "rpd": 1500,
+      "health": {
+        "status": "http_404",
+        "latency_ms": 58,
+        "last_checked": "2026-12-24T10:45:54.488Z"
+      }
     }
   ]
 }
