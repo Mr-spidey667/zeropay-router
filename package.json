@@ -1,0 +1,16 @@
+{
+  "name": "zeropay-router",
+  "version": "1.0.0",
+  "description": "Zero-paywall, zero-dependency OpenAI & Anthropic-compatible router that stacks free LLM tiers with live failover and quota tracking.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "keywords": ["llm", "llm-router", "openai-compatible", "anthropic", "claude-code", "free-tier", "proxy"]
+}
