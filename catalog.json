@@ -12,8 +12,8 @@
       "rpd": 200,
       "health": {
         "status": "healthy",
-        "latency_ms": 66,
-        "last_checked": "2026-12-24T10:45:54.496Z"
+        "latency_ms": 74,
+        "last_checked": "2026-12-24T11:08:36.551Z"
       }
     },
     {
@@ -27,8 +27,8 @@
       "rpd": 1000,
       "health": {
         "status": "reachable",
-        "latency_ms": 138,
-        "last_checked": "2026-12-24T10:45:54.523Z"
+        "latency_ms": 81,
+        "last_checked": "2026-12-24T11:08:36.601Z"
       }
     },
     {
@@ -42,8 +42,8 @@
       "rpd": 500,
       "health": {
         "status": "reachable",
-        "latency_ms": 252,
-        "last_checked": "2026-12-24T10:45:54.683Z"
+        "latency_ms": 139,
+        "last_checked": "2026-12-24T11:08:36.660Z"
       }
     },
     {
@@ -57,8 +57,8 @@
       "rpd": 1500,
       "health": {
         "status": "http_404",
-        "latency_ms": 58,
-        "last_checked": "2026-12-24T10:45:54.488Z"
+        "latency_ms": 27,
+        "last_checked": "2026-12-24T11:08:36.548Z"
       }
     }
   ]
