@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "routes": [
     {
       "id": "openrouter-free",
@@ -12,8 +12,8 @@
       "rpd": 200,
       "health": {
         "status": "healthy",
-        "latency_ms": 119,
-        "last_checked": "2026-12-30T11:31:39.660Z"
+        "latency_ms": 99,
+        "last_checked": "2026-12-31T11:54:06.965Z"
       }
     },
     {
@@ -27,8 +27,8 @@
       "rpd": 1000,
       "health": {
         "status": "reachable",
-        "latency_ms": 102,
-        "last_checked": "2026-12-30T11:31:39.703Z"
+        "latency_ms": 124,
+        "last_checked": "2026-12-31T11:54:07.028Z"
       }
     },
     {
@@ -42,8 +42,8 @@
       "rpd": 500,
       "health": {
         "status": "reachable",
-        "latency_ms": 241,
-        "last_checked": "2026-12-30T11:31:39.843Z"
+        "latency_ms": 176,
+        "last_checked": "2026-12-31T11:54:07.081Z"
       }
     },
     {
@@ -57,8 +57,8 @@
       "rpd": 1500,
       "health": {
         "status": "http_404",
-        "latency_ms": 61,
-        "last_checked": "2026-12-30T11:31:39.665Z"
+        "latency_ms": 81,
+        "last_checked": "2026-12-31T11:54:06.987Z"
       }
     }
   ]
