@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "routes": [
     {
       "id": "openrouter-free",
@@ -12,23 +12,8 @@
       "rpd": 200,
       "health": {
         "status": "healthy",
-        "latency_ms": 85,
-        "last_checked": "2027-01-01T12:07:53.932Z"
-      }
-    },
-    {
-      "id": "groq-llama-3.3-70b",
-      "provider": "groq",
-      "base_url": "https://api.groq.com/openai/v1",
-      "env_key": "GROQ_API_KEY",
-      "model": "llama-3.3-70b-versatile",
-      "tier": "smart",
-      "rpm": 30,
-      "rpd": 1000,
-      "health": {
-        "status": "reachable",
-        "latency_ms": 52,
-        "last_checked": "2027-01-01T12:07:53.941Z"
+        "latency_ms": 146,
+        "last_checked": "2027-01-02T11:04:19.450Z"
       }
     },
     {
@@ -42,8 +27,23 @@
       "rpd": 500,
       "health": {
         "status": "reachable",
-        "latency_ms": 210,
-        "last_checked": "2027-01-01T12:07:54.100Z"
+        "latency_ms": 198,
+        "last_checked": "2027-01-02T11:04:19.557Z"
+      }
+    },
+    {
+      "id": "groq-llama-3.3-70b",
+      "provider": "groq",
+      "base_url": "https://api.groq.com/openai/v1",
+      "env_key": "GROQ_API_KEY",
+      "model": "llama-3.3-70b-versatile",
+      "tier": "smart",
+      "rpm": 30,
+      "rpd": 1000,
+      "health": {
+        "status": "reachable",
+        "latency_ms": 318,
+        "last_checked": "2027-01-02T11:04:19.676Z"
       }
     },
     {
@@ -57,8 +57,8 @@
       "rpd": 1500,
       "health": {
         "status": "http_404",
-        "latency_ms": 43,
-        "last_checked": "2027-01-01T12:07:53.935Z"
+        "latency_ms": 95,
+        "last_checked": "2027-01-02T11:04:19.455Z"
       }
     }
   ]
